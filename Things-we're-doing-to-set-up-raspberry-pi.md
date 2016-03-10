@@ -10,8 +10,13 @@ sudo dd if=/dev/rdisk2s1 of=~/Documents/pi.img bs=1m
 ```
 
 To copy the image onto another sd card:
+format the target disk using [SDFormatter](https://www.sdcard.org/downloads/formatter_4/eula_mac/SDFormatter_4.00B.pkg) 
+
+find the correct disk number using diskutil, then unmount it and copy the image to it
 ```term
-sudo dd if=/dev/rdisk2s1 of=~/Documents/pi.img bs=1m
+diskutil list
+diskutil unmountDisk /dev/disk<number>
+sudo dd bs=1m if=~/Documents/pi.img of=/dev/rdisk<number>
 ```
 
 
