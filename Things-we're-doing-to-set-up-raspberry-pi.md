@@ -2,7 +2,7 @@ Initially, we set up the raspi with NOOBS by following the steps in the [set up 
 
 Then ssh'ed in and installed node according to [this guide](https://learn.adafruit.com/node-embedded-development/connecting-via-ssh)
 
-TODO: [install zeroconf on the pi](https://learn.adafruit.com/node-embedded-development/connecting-via-ssh) so that our raspberry pi can be accessed automagically over local network at raspberrypi.local
+**TODO:** [install zeroconf on the pi](https://learn.adafruit.com/node-embedded-development/connecting-via-ssh) so that our raspberry pi can be accessed automagically over local network at raspberrypi.local
 
 ##SD card cloning
 
