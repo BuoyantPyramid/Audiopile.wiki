@@ -8,12 +8,12 @@ TODO: [install zeroconf on the pi](https://learn.adafruit.com/node-embedded-deve
 
 More info [here](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 
-To copy the sd card to a disk image on your computer (yours might not be "disk2s1"):
+####To copy the sd card to a disk image on your computer (yours might not be "disk2s1"):
 ```term
 sudo dd if=/dev/rdisk2s1 of=~/Documents/pi.img bs=1m
 ```
 
-To copy the image onto another sd card:
+####To copy the image onto another sd card:
 format the target disk using [SDFormatter](https://www.sdcard.org/downloads/formatter_4/eula_mac/SDFormatter_4.00B.pkg) 
 
 find the correct disk number using diskutil, then unmount it and copy the image to it
