@@ -4,6 +4,8 @@ Then ssh'ed in and installed node according to [this guide](https://learn.adafru
 
 TODO: [install zeroconf on the pi](https://learn.adafruit.com/node-embedded-development/connecting-via-ssh) so that our raspberry pi can be accessed automagically over local network at raspberrypi.local
 
+##SD card cloning
+More info [here](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 To copy the sd card to a disk image on your computer (yours might not be "disk2s1"):
 ```term
 sudo dd if=/dev/rdisk2s1 of=~/Documents/pi.img bs=1m
