@@ -23,4 +23,6 @@ diskutil unmountDisk /dev/disk<number>
 sudo dd bs=1m if=~/Documents/pi.img of=/dev/rdisk<number>
 ```
 
+##Turning RPI into a hotspot
+do [this](https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/)
 
